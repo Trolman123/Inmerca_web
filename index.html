@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="canonical" href="./">
+
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/logo-inmerca-icon.png">
+
+<title>INMERCA — Oilfield Services. Petroleum Tank & Pipeline Maintenance.</title>
+<meta name="description" content="INMERCA — Industrial construction and maintenance services: fleet maintenance, civil works, industrial welding, heavy mobilization, earthmoving, pipelines and oilfield supply. 20+ years operating for Chevron at Campo Boscán, Km 45.">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/style.css" media="not all and (max-width: 720px)">
+<link rel="stylesheet" href="css/mobile.css" media="(max-width: 720px)">
+<link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#inicio" class="logo" aria-label="INMERCA — Home">
+      <img src="images/logo-inmerca-naranja.png" alt="INMERCA — Soluciones Industriales" class="logo-img" width="180" height="32" loading="eager" decoding="async">
+    </a>
+    <div class="desktop-only nav-links">
+      <a href="#inicio" data-i18n="nav.home">Home</a>
+      <a href="#nosotros" data-i18n="nav.about">About</a>
+      <a href="#servicios" data-i18n="nav.services">Services</a>
+      <a href="#flota" data-i18n="nav.fleet">Fleet</a>
+      <a href="#operaciones" data-i18n="nav.operations">Operations</a>
+      <a href="#contacto" data-i18n="nav.contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <div class="lang-switch" id="langSwitch" aria-label="Language switch">
+        <button data-lang="en" class="active" aria-pressed="true">EN</button>
+        <span class="desktop-only">/</span>
+        <button data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a href="#contacto" class="desktop-only nav-cta"><span data-i18n="nav.quote">Get a Quote</span> <span>→</span></a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false"><span></span></button>
+  </div>
+  <div class="scroll-meter" aria-hidden="true"></div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" inert>
+  <div class="menu-links">
+    <a href="#inicio"><span data-i18n="nav.home">Home</span> <em class="mobile-only">01</em><small class="desktop-only">01 — Home</small></a>
+    <a href="#nosotros"><span data-i18n="nav.about">About</span> <em class="mobile-only">02</em><small class="desktop-only">02 — About</small></a>
+    <a href="#servicios"><span data-i18n="nav.services">Services</span> <em class="mobile-only">03</em><small class="desktop-only">03 — Petroleum Services</small></a>
+    <a href="#flota"><span data-i18n="nav.fleet">Fleet</span> <em class="mobile-only">04</em><small class="desktop-only">04 — Fleet & Equipment</small></a>
+    <a href="#operaciones"><span data-i18n="nav.operations">Operations</span> <em class="mobile-only">05</em><small class="desktop-only">05 — Oilfield</small></a>
+    <a href="#contacto"><span data-i18n="nav.contact">Contact</span> <em class="mobile-only">06</em><small class="desktop-only">06 — Quote</small></a>
+  </div>
+  <div class="m-lang-switch">
+    <button data-lang="en" class="active">EN — English</button>
+    <button data-lang="es">ES — Español</button>
+  </div>
+  <div class="desktop-only" style="margin-top:auto;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--font-label);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.5)">
+    <span>INMERCA — Petroleum & Welding</span>
+    <span>Chevron Operations Partner</span>
+  </div>
+  <div class="desktop-only" style="display:flex;gap:8px;flex-wrap:wrap;font-family:var(--font-label);font-size:10px;letter-spacing:0.12em;text-transform:uppercase">
+    <a href="mailto:Info@inmerca.net" style="color:var(--accent);border:1px solid var(--accent);padding:6px 10px">Info@inmerca.net</a>
+    <a href="tel:+17866568804" style="color:#fff;border:1px solid rgba(255,255,255,0.14);padding:6px 10px">+1 (786) 656-8804</a>
+  </div>
+  <div class="mobile-only menu-extra">
+    <a href="#contacto" class="m-menu-cta"><span data-i18n="nav.quoteMobile">Request Quote</span> <span>→</span></a>
+    <div style="margin-top:14px;display:flex;gap:8px">
+      <a href="mailto:Info@inmerca.net" style="flex:1;text-align:center;border:1px solid var(--accent);color:var(--accent);padding:10px;font-family:var(--font-label);font-size:10px;letter-spacing:0.1em">Info@inmerca.net</a>
+      <a href="tel:+17866568804" style="flex:1;text-align:center;border:1px solid var(--line);color:#fff;padding:10px;font-family:var(--font-label);font-size:10px;letter-spacing:0.1em">+1 786 656-8804</a>
+    </div>
+    <div class="m-menu-foot">
+      <span data-i18n="mobile.menuFoot1"><strong>INMERCA</strong> — Maintenance • Logistics • Operations</span>
+      <span data-i18n="mobile.menuFoot2">Chevron operations — Oilfield</span>
+      <span style="margin-top:6px;opacity:.5">Foto 100% real — Archivo INMERCA • Petroleum focus</span>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-media">
+    <img src="images/inmerca-sede.webp" alt="INMERCA — Sede Soluciones Industriales" fetchpriority="high">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-kicker">
+        <div class="line"></div>
+        <p data-i18n="hero.kicker">Petroleum & Industrial Maintenance</p>
+      </div>
+      <h1>
+        <span class="break" data-i18n="hero.title1">OILFIELD.</span>
+        <span class="break outline" data-i18n="hero.title2">MAINTENANCE.</span>
+        <span class="break" data-i18n="hero.title3">INFRASTRUCTURE & WELDING.</span>
+      </h1>
+      <p class="desktop-only hero-desc" data-i18n-html="hero.desc">
+        <strong>INMERCA</strong> is <strong>Industria Mecánica Rubio C.A.</strong> — 20+ years delivering <strong>comprehensive petroleum services</strong>: industrial construction and field maintenance services for large-scale, high-level projects requiring high standards of quality and industrial safety, focused on the oil & gas and petrochemical industries in general.
+      </p>
+      <p class="mobile-only desc" data-i18n="m.hero.desc">Integrated solutions for fleets, machinery, tanks, pipelines and industrial operations that cannot stop.</p>
+      <div class="hero-actions">
+        <a href="#servicios" class="btn-primary"><span data-i18n="hero.btnServices">OUR SERVICES</span> <span>→</span></a>
+        <br class="mobile-only">
+        <a href="#operaciones" class="desktop-only btn-ghost" data-i18n="hero.btnOps">PETROLEUM OPERATIONS</a>
+        <a href="#contacto" class="btn-invest"><span data-i18n="hero.btnInvest">INVEST IN INMERCA</span> <span>↗</span></a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-meta">
+        <div><strong data-i18n="hero.meta.tanks">TANKS — Cleaning, inspection & repair</strong></div>
+        <div><strong data-i18n="hero.meta.pipes">PIPELINES — Ducts & flowlines</strong></div>
+        <div><strong data-i18n="hero.meta.welding">WELDING & INFRASTRUCTURE — Electric & gas</strong></div>
+        <div style="margin-top:8px;opacity:.5" data-i18n="hero.meta.sub">Uptime • Field response • HSE</div>
+      </div>
+      <div class="hero-scroll"><i></i> SCROLL</div>
+    </div>
+  </div>
+  <div class="hero-bottom-bar">
+    <span data-i18n="hero.bottomLeft">INMERCA — Operational reliability in every job</span>
+    <span data-i18n="hero.bottomRight">Fleets • Welding • Civil works • Pipelines • Earthmoving • Logistics</span>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro" id="nosotros">
+  <div class="container">
+    <div class="intro-grid">
+      <div>
+        <div class="eyebrow" data-i18n="intro.eyebrow">INDUSTRIA MECÁNICA RUBIO C.A. — RIF J-309999435 • 20+ YEARS</div>
+        <h2 class="desktop-only reveal" data-i18n-html="intro.title">SOLUTIONS FOR OPERATIONS <span>THAT CANNOT</span> <span class="highlight">STOP</span> <span class="accent">RUNNING.</span></h2>
+        <h2 class="mobile-only m-h2" data-i18n-html="intro.titleMobile">SOLUTIONS FOR<br>OPERATIONS<br><span class="acc">THAT CANNOT<br>STOP.</span></h2>
+        <div class="hair"></div>
+        <div class="intro-copy reveal reveal-d1">
+          <p class="m-p" data-i18n-html="intro.mission"><strong>Mission:</strong> Provide integrated solutions in industrial mechanical services and the supply of highly reliable land and maritime fleets, ensuring operational continuity for our clients in Zulia and nationwide, in line with strict standards for safety, quality, and environmental responsibility.</p>
+          <p class="m-p" data-i18n-html="intro.vision"><strong>Vision:</strong> Be the leading strategic partner in mechanical engineering and multimodal logistics support (land and maritime) in the west of the country, recognized for our ability to respond immediately, our technological innovation, and our role in advancing industrial and commercial development in the energy sector and other productive industries.</p>
+        </div>
+        <div class="desktop-only intro-stats reveal reveal-d2">
+          <div class="intro-stat">
+            <div class="n" data-i18n="intro.stat1n">TANK</div>
+            <div class="k" data-i18n="intro.stat1k">Petroleum tanks • Cleaning & repair</div>
+            <p data-i18n="intro.stat1p">Cleaning, inspection, coating and calibration that extend asset life and prevent leaks.</p>
+          </div>
+          <div class="intro-stat">
+            <div class="n" data-i18n="intro.stat2n">PIPELINE</div>
+            <div class="k" data-i18n="intro.stat2k">Ducts • Flowlines • Integrity</div>
+            <p data-i18n="intro.stat2p">Preventive maintenance and integrity management for ducts and flowlines.</p>
+          </div>
+          <div class="intro-stat">
+            <div class="n" data-i18n="intro.stat3n">WELDING</div>
+            <div class="k" data-i18n="intro.stat3k">Electric & gas • Certified</div>
+            <p data-i18n="intro.stat3p">Certified welding, fabrication and emergency repair for tanks, pipes and structures.</p>
+          </div>
+          <div class="intro-stat">
+            <div class="n" data-i18n="intro.stat4n">FIELD OPS</div>
+            <div class="k" data-i18n="intro.stat4k">Civil works • Earthmoving • Industrial</div>
+            <p data-i18n="intro.stat4p">Industrial civil works, earthmoving and full oilfield industrial maintenance.</p>
+          </div>
+        </div>
+      </div>
+      <div class="intro-image reveal reveal-d2" style="aspect-ratio:auto">
+        <img src="images/intro-campo.webp" alt="INMERCA — Heavy lift field operation" loading="lazy" style="height:auto;object-fit:contain;object-position:center">
+        <div class="intro-image-caption">
+          <span data-i18n="intro.caption">FIELD OPS — REAL INMERCA ARCHIVE</span>
+          <span><img src="images/logo-inmerca-naranja.png" alt="INMERCA" style="height:14px;width:auto;display:inline-block;vertical-align:middle;opacity:0.9"></span>
+        </div>
+      </div>
+      <div class="mobile-only">
+        <p class="m-p" style="font-size:12px;color:var(--muted2);margin-top:8px" data-i18n="intro.caption">FIELD OPS — REAL INMERCA ARCHIVE</p>
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;font-family:var(--font-label);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)">
+          <span style="padding:6px 8px;border:1px solid var(--line);background:var(--bg2)">FLEETS</span>
+          <span style="padding:6px 8px;border:1px solid var(--line);background:var(--bg2)">CIVIL</span>
+          <span style="padding:6px 8px;border:1px solid var(--accent);color:var(--accent)">WELDING</span>
+          <span style="padding:6px 8px;border:1px solid var(--line);background:var(--bg2)">DUCTS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios" id="servicios">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow" data-i18n="services.eyebrow">Capabilities — 11 industrial services</div>
+        <h2 class="desktop-only" data-i18n-html="services.title">CORE <i>SERVICES</i></h2>
+        <h2 class="mobile-only m-h2" data-i18n="nav.services">Services</h2>
+      </div>
+      <p class="desktop-only" data-i18n="services.desc">An integrated platform to keep your operation running. Each service is delivered with protocols, traceability and focus on uptime — especially for oilfield assets.</p>
+      <p class="mobile-only m-p" style="margin-top:10px;max-width:28ch" data-i18n="services.mobileDesc">An integrated platform to keep your operation running. No unnecessary complexity — even for petroleum assets.</p>
+    </div>
+  </div>
+
+  <div class="container service-body">
+    <div class="servicios-list">
+      <!-- 01 -->
+      <div class="svc reveal">
+        <div class="svc-num">01</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc1.title">LIGHT & HEAVY FLEET MAINTENANCE</h3>
+          <p data-i18n="svc1.desc">Corrective and preventive maintenance for private fleets — light and heavy vehicles. Scheduled plans, field response and workshop support to keep every unit available.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc1.t1">Preventive</span>
+            <span class="svc-tag" data-i18n="svc1.t2">Corrective</span>
+            <span class="svc-tag" data-i18n="svc1.t3">Light & heavy</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-flotas-01.webp" alt="Petroleum fleet maintenance INMERCA" loading="lazy">
+          <div class="svc-caption"><span>FLOTA-01 — LIGHT & HEAVY</span><span>INMERCA</span></div>
+        </div>
+      </div>
+      <!-- 02 -->
+      <div class="svc reveal">
+        <div class="svc-num">02</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc2.title">INDUSTRIAL CIVIL CONSTRUCTION</h3>
+          <p data-i18n="svc2.desc">Construction of industrial civil works: foundations, structures, buildings and oilfield facilities executed to specification, on schedule and under strict safety standards.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc2.t1">Civil works</span>
+            <span class="svc-tag" data-i18n="svc2.t2">Foundations</span>
+            <span class="svc-tag" data-i18n="svc2.t3">Structures</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-civil-02.webp" alt="INMERCA — Obra civil industrial, retroexcavadora John Deere en campo" loading="lazy" style="object-position:center 62%">
+          <div class="svc-caption"><span>CIVIL-02 — FIELD WORK • REAL OPS</span><span>INMERCA</span></div>
+        </div>
+      </div>
+      <!-- 03 -->
+      <div class="svc reveal">
+        <div class="svc-num">03</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc3.title">INDUSTRIAL WELDING</h3>
+          <p data-i18n="svc3.desc">Industrial welding jobs: electric and gas welding for structures, piping, tanks and equipment, executed by qualified personnel with verified procedures.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc3.t1">Electric</span>
+            <span class="svc-tag" data-i18n="svc3.t2">Gas</span>
+            <span class="svc-tag" data-i18n="svc3.t3">Qualified</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-soldadura-03.webp" alt="INMERCA — Soldadura industrial certificada en tanque" loading="lazy" style="object-position:30% 50%">
+          <div class="svc-caption"><span>WELD-03 — CERTIFIED • REAL OPS</span><span>ELECTRIC & GAS</span></div>
+        </div>
+      </div>
+      <!-- 04 -->
+      <div class="svc reveal">
+        <div class="svc-num">04</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc4.title">HEAVY & INDUSTRIAL FLEET MOBILIZATION</h3>
+          <p data-i18n="svc4.desc">Heavy and industrial fleet movement services: lifting, loading, transport and positioning of machinery, modules and oversized loads with certified rigging.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc4.t1">Lifting</span>
+            <span class="svc-tag" data-i18n="svc4.t2">Transport</span>
+            <span class="svc-tag" data-i18n="svc4.t3">Rigging</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-pesadas-04.webp" alt="INMERCA — Movilización pesada, camión JAC con lowboy y retroexcavadora" loading="lazy" style="object-position:center 38%">
+          <div class="svc-caption"><span>HEAVY-04 — TRANSPORT • REAL OPS</span><span>INMERCA</span></div>
+        </div>
+      </div>
+      <!-- 05 -->
+      <div class="svc reveal">
+        <div class="svc-num">05</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc5.title">EARTHMOVING & ENVIRONMENTAL REMEDIATION</h3>
+          <p data-i18n="svc5.desc">Earthmoving and environmental remediation of oil spills: containment, removal and cleanup of affected areas under environmental and HSE criteria.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc5.t1">Earthmoving</span>
+            <span class="svc-tag" data-i18n="svc5.t2">Spill cleanup</span>
+            <span class="svc-tag" data-i18n="svc5.t3">Remediation</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-tierra-05.webp" alt="Earthmoving and environmental remediation INMERCA" loading="lazy">
+          <div class="svc-caption"><span>EARTH-05 — REMEDIATION</span><span>HSE COMPLIANT</span></div>
+        </div>
+      </div>
+      <!-- 06 -->
+      <div class="svc reveal">
+        <div class="svc-num">06</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc6.title">OILFIELD SUPPLY & CONSULTING</h3>
+          <p data-i18n="svc6.desc">Industrial oilfield consulting and supply: equipment, materials and technical guidance for continuous, reliable operations.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc6.t1">Supply</span>
+            <span class="svc-tag" data-i18n="svc6.t2">Equipment</span>
+            <span class="svc-tag" data-i18n="svc6.t3">Consulting</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-suministros-06.webp" alt="Field equipment INMERCA" loading="lazy">
+          <div class="svc-caption"><span>SUPPLY-06 — EQUIPMENT</span><span>INMERCA</span></div>
+        </div>
+      </div>
+      <!-- 07 -->
+      <div class="svc reveal">
+        <div class="svc-num">07</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc7.title">QUALIFIED PERSONNEL</h3>
+          <p data-i18n="svc7.desc">Supply of qualified personnel with high levels of experience and preparation: screened crews ready for demanding industrial and oilfield environments.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc7.t1">Screened</span>
+            <span class="svc-tag" data-i18n="svc7.t2">Experienced</span>
+            <span class="svc-tag" data-i18n="svc7.t3">Field-ready</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-personal-07.webp" alt="Qualified personnel INMERCA" loading="lazy">
+          <div class="svc-caption"><span>CREW-07 — FIELD-READY</span><span>INMERCA</span></div>
+        </div>
+      </div>
+      <!-- 08 -->
+      <div class="svc reveal">
+        <div class="svc-num">08</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc8.title">FIELD CORPORATE RELOCATION</h3>
+          <p data-i18n="svc8.desc">Corporate moves in the field: relocation of offices, modules, camps and operational facilities with planning, transport and setup.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc8.t1">Modules</span>
+            <span class="svc-tag" data-i18n="svc8.t2">Camps</span>
+            <span class="svc-tag" data-i18n="svc8.t3">Setup</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-mudanzas-08.webp" alt="Field corporate relocation INMERCA" loading="lazy">
+          <div class="svc-caption"><span>MOVE-08 — MODULES</span><span>INMERCA</span></div>
+        </div>
+      </div>
+      <!-- 09 -->
+      <div class="svc reveal">
+        <div class="svc-num">09</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc9.title">PIPELINES & PUMP/COMPRESSOR STATIONS</h3>
+          <p data-i18n="svc9.desc">Construction and maintenance of oil pipelines, gas pipelines and pumping or compression storage facilities — integrity and continuity for hydrocarbon transport.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc9.t1">Oil & gas</span>
+            <span class="svc-tag" data-i18n="svc9.t2">Stations</span>
+            <span class="svc-tag" data-i18n="svc9.t3">Integrity</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-ductos-02.webp" alt="Oil and gas pipelines night operation INMERCA" loading="lazy">
+          <div class="svc-caption"><span>PIPE-09 — DUCTS & STATIONS</span><span>OIL & GAS</span></div>
+        </div>
+      </div>
+      <!-- 10 -->
+      <div class="svc reveal">
+        <div class="svc-num">10</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc10.title">STORAGE & DECARBONIZATION PROJECTS</h3>
+          <p data-i18n="svc10.desc">Project development for storage and decarbonization: engineering and execution support for cleaner, more efficient energy infrastructure.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc10.t1">Storage</span>
+            <span class="svc-tag" data-i18n="svc10.t2">Engineering</span>
+            <span class="svc-tag" data-i18n="svc10.t3">Decarbonization</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-tanque-01.webp" alt="Storage tank INMERCA" loading="lazy">
+          <div class="svc-caption"><span>STORE-10 — PROJECTS</span><span>INMERCA</span></div>
+        </div>
+      </div>
+      <!-- 11 -->
+      <div class="svc reveal">
+        <div class="svc-num">11</div>
+        <div class="svc-content">
+          <h3 data-i18n="svc11.title">INVESTMENT CONSORTIA & ALLIANCES</h3>
+          <p data-i18n="svc11.desc">Consortia and alliances for public and private investment, national and international — large-scale, plug-and-play projection business.</p>
+          <div class="svc-meta">
+            <span class="svc-tag" data-i18n="svc11.t1">Consortia</span>
+            <span class="svc-tag" data-i18n="svc11.t2">Alliances</span>
+            <span class="svc-tag" data-i18n="svc11.t3">Plug & play</span>
+          </div>
+        </div>
+        <div class="svc-media">
+          <img src="images/svc-alianzas-11.webp" alt="INMERCA — Reunión de alianzas y equipo operativo" loading="lazy" style="object-position:center 28%">
+          <div class="svc-caption"><span>ALLY-11 — TEAM • REAL OPS</span><span>PLUG & PLAY</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-only m-services-foot">
+    <span>Fleets • Welding • Civil works • Pipelines</span>
+    <span style="color:var(--accent)">INMERCA</span>
+  </div>
+</section>
+
+<!-- FLOTA -->
+<section class="flota" id="flota">
+  <div class="container">
+    <div class="flota-head reveal">
+      <div class="mobile-only eyebrow" data-i18n="fleet.eyebrow">Fleet & machinery — Real</div>
+      <h2 class="m-h2" data-i18n-html="fleet.title">FLEET <em>&</em><br>EQUIPMENT</h2>
+      <p class="m-p" data-i18n="fleet.desc">Operational capacity proven in real INMERCA imagery. Light & heavy vehicles, machinery and tools in workshop and field — ready where your operation requires, including petroleum sites.</p>
+    </div>
+    <div class="flota-grid">
+      <div class="fg-a">
+        <img src="images/flota-a.webp" alt="Secured heavy load INMERCA" loading="lazy" style="object-position:center 42%">
+        <div class="flota-label"><h4 data-i18n="fleet.a.title">Operational vehicles</h4><span class="desktop-only" data-i18n="fleet.a.cap">01 — Light fleet & 4x4</span><span class="mobile-only">01</span></div>
+      </div>
+      <div class="fg-b">
+        <img src="images/flota-b.webp" alt="Machinery in operation INMERCA" loading="lazy" style="object-position:center 50%">
+        <div class="flota-label"><h4 data-i18n="fleet.b.title">Field maintenance</h4><span class="desktop-only" data-i18n="fleet.b.cap">02 — Intervention</span><span class="mobile-only">03</span></div>
+      </div>
+      <div class="desktop-only fg-c">
+        <img src="images/flota-c.webp" alt="Earthmoving INMERCA" loading="lazy">
+        <div class="flota-label"><h4 data-i18n="fleet.c.title">Tools & Equipment</h4><span data-i18n="fleet.c.cap">03 — Workshop</span></div>
+      </div>
+      <div class="fg-d">
+        <img src="images/10.webp" alt="Operación flota" loading="lazy">
+        <div class="flota-label"><h4 data-i18n="fleet.d.title">Integrated operation — Workshop & field</h4><span class="desktop-only" data-i18n="fleet.d.cap">04 — Full coverage</span><span class="mobile-only">02</span></div>
+      </div>
+    </div>
+    <div class="flota-foot reveal">
+      <span data-i18n="fleet.footLeft">Photo archive — Real INMERCA operations. All images are fleet & field operations.</span>
+      <span style="white-space:nowrap" data-i18n="fleet.footRight">1440PX • FULL-WIDTH EDITORIAL</span>
+    </div>
+
+    <!-- Flota adicional de escritorio -->
+    <div class="flota-extra reveal">
+      <div>
+        <img src="images/18.webp" alt="Vehículos INMERCA" loading="lazy">
+        <div class="flota-label"><h4 data-i18n="fleet.e.title">Yard units</h4><span data-i18n="fleet.e.cap">05</span></div>
+      </div>
+      <div>
+        <img src="images/flota-d.webp" alt="Crane operation INMERCA" loading="lazy">
+        <div class="flota-label"><h4 data-i18n="fleet.f.title">Heavy machinery</h4><span data-i18n="fleet.f.cap">06 — Field</span></div>
+      </div>
+      <div>
+        <img src="images/flota-e.webp" alt="Lifting operation INMERCA" loading="lazy">
+        <div class="flota-label"><h4 data-i18n="fleet.g.title">Technical detail</h4><span data-i18n="fleet.g.cap">07 — Components</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPERACIONES PETROLERAS -->
+<section class="operaciones" id="operaciones">
+  <div class="op-media reveal">
+    <img src="images/ops-campo.webp" alt="Oilfield operations INMERCA" loading="lazy">
+    <div class="op-badges">
+      <span data-i18n="ops.badgeLeft">Oilfield — Real operation</span>
+      <span data-i18n="ops.badgeRight">Chevron • INMERCA</span>
+    </div>
+  </div>
+  <div class="op-content reveal">
+    <div class="eyebrow" data-i18n="ops.eyebrow">Petroleum operations</div>
+    <h2 data-i18n-html="ops.title">LOGISTICS & MAINTENANCE <i>IN THE OILFIELD.</i></h2>
+    <p class="desktop-only" data-i18n-html="ops.desc">INMERCA provides <strong>logistics and petroleum maintenance for oilfield operations</strong>, currently for <strong>Chevron</strong> and expanding to broader petroleum clients. We work under strict safety procedures, operational coordination and uptime — in base and deployed in the field, including <strong>tanks, ducts, welding and infrastructure</strong>.</p>
+    <p class="mobile-only" data-i18n-html="m.ops.desc">We provide <strong>logistics and maintenance in the oilfield</strong>, currently for <strong>Chevron</strong>, under HSE and operational continuity standards — including tanks, ducts and welding.</p>
+    <div class="op-list">
+      <div class="op-item">
+        <div class="ico">01</div>
+        <div><h4 data-i18n="ops.item1.title">Field logistics</h4><p data-i18n="ops.item1.p">Mobilization, supply and support for continuous energy operations.</p></div>
+      </div>
+      <div class="op-item">
+        <div class="ico">02</div>
+        <div><h4 data-i18n="ops.item2.title">Integrated maintenance</h4><p data-i18n="ops.item2.p">Preventive & corrective for vehicles, machinery, tanks and pipelines tied to petroleum operations.</p></div>
+      </div>
+      <div class="op-item">
+        <div class="ico">03</div>
+        <div><h4 data-i18n="ops.item3.title">Safety & procedures</h4><p data-i18n="ops.item3.p">Operations aligned to HSE standards and site/client specific requirements — including welding and infrastructure.</p></div>
+      </div>
+    </div>
+    <div class="op-note">
+      <p data-i18n-html="ops.note"><strong>No inflated promises.</strong> We communicate only verifiable capabilities. We don't invent numbers, certifications or years. Our reliability is proven in our clients' operational continuity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- METODOLOGIA -->
+<section class="metodo">
+  <div class="container">
+    <div class="metodo-head reveal">
+      <div>
+        <div class="eyebrow" data-i18n="metodo.eyebrow">Way of working — 05 phases</div>
+        <h2 class="desktop-only" data-i18n-html="metodo.title">OPERATIONAL<br><span class="outline">METHODOLOGY</span></h2>
+        <h2 class="mobile-only m-h2" data-i18n="metodo.titleMobile">METHODOLOGY</h2>
+      </div>
+      <p data-i18n="metodo.desc">A clear, traceable and repeatable flow. From inspection to operation, each phase with owners, records and verification — including petroleum assets.</p>
+    </div>
+    <div class="metodo-grid">
+      <div class="metodo-step">
+        <div class="num">01</div>
+        <div class="step-copy">
+          <div class="idx">PHASE 01</div>
+          <div class="line"></div>
+          <h3 data-i18n="metodo.s1.t">INSPECTION</h3>
+          <p data-i18n="metodo.s1.p">Initial asset survey, history and operational condition. Checklist in field or workshop — including tanks & ducts.</p>
+        </div>
+      </div>
+      <div class="metodo-step">
+        <div class="num">02</div>
+        <div class="step-copy">
+          <div class="idx">PHASE 02</div>
+          <div class="line" style="background:#fff;opacity:.15"></div>
+          <h3 data-i18n="metodo.s2.t">DIAGNOSIS</h3>
+          <p data-i18n="metodo.s2.p">Technical assessment, root cause and scope & spares definition.</p>
+        </div>
+      </div>
+      <div class="metodo-step">
+        <div class="num">03</div>
+        <div class="step-copy">
+          <div class="idx">PHASE 03</div>
+          <div class="line"></div>
+          <h3 data-i18n="metodo.s3.t">MAINTENANCE</h3>
+          <p data-i18n="metodo.s3.p">Preventive or corrective execution with procedures, calibrated tools and quality control — including welding.</p>
+        </div>
+      </div>
+      <div class="metodo-step">
+        <div class="num">04</div>
+        <div class="step-copy">
+          <div class="idx">PHASE 04</div>
+          <div class="line" style="background:#fff;opacity:.15"></div>
+          <h3 data-i18n="metodo.s4.t">VERIFICATION</h3>
+          <p data-i18n="metodo.s4.p">Functional testing, parameter validation and documented release.</p>
+        </div>
+      </div>
+      <div class="metodo-step accent">
+        <div class="num">05</div>
+        <div class="step-copy">
+          <div class="idx" style="color:rgba(255,255,255,0.7)">PHASE 05</div>
+          <div class="line" style="background:#fff"></div>
+          <h3 data-i18n="metodo.s5.t">OPERATION</h3>
+          <p data-i18n="metodo.s5.p">Return to service with monitoring and next preventive cycle scheduling.</p>
+        </div>
+      </div>
+    </div>
+    <div class="desktop-only hair" style="margin-top:24px"></div>
+    <div class="metodo-foot reveal">
+      <span data-i18n="metodo.footLeft">Each intervention documented — History per unit — Full traceability</span>
+      <span data-i18n="metodo.footRight">Workshop • Field • Chevron Base</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONFIABILIDAD -->
+<section class="confi">
+  <div class="container">
+    <div class="confi-grid">
+      <div class="confi-left reveal">
+        <div class="eyebrow" data-i18n="confi.eyebrow">Experience & reliability</div>
+        <h2 data-i18n-html="confi.title">SAFETY.<br>RELIABILITY.<br><em>CONTINUITY.</em></h2>
+        <p data-i18n-html="confi.p">Operating fleets and machinery in industrial and petroleum environments demands more than technique: it demands <strong>operational discipline, response and accountability</strong> in every intervention. At INMERCA each service is designed so your operation doesn't stop.</p>
+        <div class="desktop-only confi-quote">
+          <i></i>
+          <p data-i18n-html="confi.quote">“We don't promise numbers we can't back. We promise <strong>clear procedures, trained personnel and availability</strong> to attend where and when the operation requires — from tanks to pipelines and infrastructure.”<br><span class="quote-source">— INMERCA operating principle</span></p>
+        </div>
+        <div class="desktop-only confi-tags">
+          <span>Operational response</span>
+          <span>Certified welding • Infrastructure</span>
+        </div>
+        <div class="mobile-only m-confi-quote" data-i18n-html="m.confi.quote">No invented figures. Only <strong>clear procedures and availability</strong> where the operation demands — from tanks to infrastructure.</div>
+        <div class="mobile-only m-confi-tags"><span class="acc">Welding • Infrastructure</span><span>Petroleum maintenance</span><span>Tank & Duct</span></div>
+      </div>
+      <div class="desktop-only confi-right reveal reveal-d1">
+        <div class="confi-item">
+          <div class="icon">◈</div>
+          <div>
+            <h4 data-i18n="confi.item1.t">Safety</h4>
+            <p data-i18n="confi.item1.p">Procedures, PPE and validations in every task. Safe work culture in workshop and field.</p>
+          </div>
+        </div>
+        <div class="confi-item">
+          <div class="icon">◎</div>
+          <div>
+            <h4 data-i18n="confi.item2.t">Reliability</h4>
+            <p data-i18n="confi.item2.p">Traceable and verified interventions. We deliver equipment ready and documented to operate.</p>
+          </div>
+        </div>
+        <div class="confi-item">
+          <div class="icon">⬢</div>
+          <div>
+            <h4 data-i18n="confi.item3.t">Operational response</h4>
+            <p data-i18n="confi.item3.p">Deployment capacity at base and in the field, with logistics coordination to minimize downtime.</p>
+          </div>
+        </div>
+        <div class="confi-item">
+          <div class="icon">⬣</div>
+          <div>
+            <h4 data-i18n="confi.item4.t">Specialized maintenance</h4>
+            <p data-i18n="confi.item4.p">Technical personnel skilled in vehicles, heavy machinery, hydraulic & electrical systems, welding and petroleum assets.</p>
+          </div>
+        </div>
+        <div class="confi-item" style="border:1px solid var(--accent);margin-top:8px;padding:20px;background:rgba(255,59,20,0.06)">
+          <div class="icon" style="border-color:var(--accent);color:var(--accent);background:rgba(255,59,20,0.12)">✓</div>
+          <div>
+            <h4 style="color:var(--accent)" data-i18n="confi.item5.t">Operational continuity</h4>
+            <p data-i18n-html="confi.item5.p">The end goal is one: that your fleet, machinery, tanks and pipelines <strong>keep producing</strong>, with availability and predictability.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+  <div class="container">
+    <div class="galeria-head reveal">
+      <div>
+        <div class="eyebrow" data-i18n="galeria.eyebrow">Visual archive — Real operations</div>
+        <h2 class="desktop-only" data-i18n-html="galeria.title">GALLERY<br><span class="outline">OPERATIONS</span></h2>
+        <h2 class="mobile-only m-h2">GALLERY</h2>
+      </div>
+      <p class="desktop-only" data-i18n="galeria.desc">Real INMERCA industrial photography. Documentary portfolio of fleet, workshop, field and petroleum operations. Every image is part of the company's day-to-day.</p>
+      <p class="mobile-only m-p" data-i18n="m.galeria.desc">Real INMERCA industrial photography. Vertical sequence, large and breathing.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="galeria-mosaic">
+      <!-- row 1 -->
+      <div class="gm-trench">
+        <img src="images/gal-trench.webp" alt="Trenching INMERCA" loading="lazy">
+        <div class="galeria-caption"><span class="cat" data-i18n="galeria.c.trench">Trenching — Earthmoving</span><span class="idx">INMERCA</span></div>
+      </div>
+      <div class="desktop-only">
+        <img src="images/gal-crane.webp" alt="Heavy crane INMERCA" loading="lazy">
+        <div class="galeria-caption"><span class="cat" data-i18n="galeria.c.crane">Heavy lift — Crane</span><span class="idx">INMERCA</span></div>
+      </div>
+      <!-- row 2 -->
+      <div>
+        <img src="images/gal-c.webp" alt="Earthmoving INMERCA" loading="lazy">
+        <div class="galeria-caption"><span class="cat" data-i18n="galeria.c.earth">Earthmoving — Field</span><span class="idx">INMERCA</span></div>
+      </div>
+      <div class="gm-yard">
+        <img src="images/gal-yard.webp" alt="Heavy lift INMERCA" loading="lazy">
+        <div class="galeria-caption"><span class="desktop-only cat" data-i18n="galeria.c.yardmach">Yard — Machinery</span><span class="mobile-only cat" data-i18n="galeria.c.crane">Heavy lift — Crane</span><span>INMERCA</span></div>
+      </div>
+      <!-- row full -->
+      <div class="gm-full">
+        <img src="images/gal-d.webp" alt="Heavy fleet INMERCA full-width" loading="lazy">
+        <div class="galeria-caption"><span class="desktop-only cat" data-i18n="galeria.c.full">Full-width — INMERCA heavy operation</span><span class="mobile-only cat" data-i18n="galeria.c.yardfleet">Yard — Heavy fleet</span><span class="idx">INMERCA</span></div>
+      </div>
+      <!-- row 3 -->
+      <div>
+        <img src="images/img_3377.webp" alt="Galería INMERCA" loading="lazy">
+        <div class="galeria-caption"><span class="cat" data-i18n="galeria.c.equip">Equipment — Verification</span><span>3377</span></div>
+      </div>
+    </div>
+    <div class="galeria-bar">
+      <span class="desktop-only" data-i18n="galeria.barLeft">6 photographs — Curated selection</span>
+      <span class="mobile-only" data-i18n="galeria.barLeftM">5 photographs — Curated selection</span>
+      <span style="color:var(--accent)" data-i18n="galeria.barRight">100% Real INMERCA</span>
+    </div>
+  </div>
+</section>
+
+<!-- ALIADOS -->
+<section class="aliados">
+  <div class="container">
+    <div class="reveal aliados-layout">
+      <div>
+        <div class="eyebrow" data-i18n="aliados.eyebrow">Business allies — Tires & spares</div>
+        <h3 class="desktop-only" data-i18n-html="aliados.title">BACKED<br><span>BY LEADING BRANDS.</span></h3>
+        <h3 class="mobile-only" data-i18n-html="aliados.titleMobile">BACKED <span>BY LEADING BRANDS.</span></h3>
+        <p class="desktop-only" data-i18n="aliados.desc">We work with certified allies to guarantee availability and quality in tires and spare parts — essential for fleet uptime in petroleum operations.</p>
+      </div>
+      <div class="aliados-grid">
+        <div>GOOD YEAR</div>
+        <div>PIRELLI</div>
+        <div>Firestone</div>
+        <div>MICHELIN</div>
+        <div>BFGoodrich</div>
+        <div>CENCOTIRE</div>
+        <div>MAXXIS</div>
+        <div>WINDFORCE</div>
+        <div>BRIDGESTONE</div>
+        <div>NEXEN TIRE</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="container">
+    <div class="contacto-grid">
+      <div class="contacto-left reveal">
+        <div class="eyebrow" data-i18n="contact.eyebrow">Contact — Quote • inmerca.k45</div>
+        <h2 class="desktop-only" data-i18n-html="contact.title">READY TO <em>KEEP</em><br><i>YOUR OPERATION</i><br>RUNNING.</h2>
+        <h2 class="mobile-only" data-i18n-html="contact.titleMobile">READY<br>TO KEEP<br><em>YOUR OPERATION</em><br><i>RUNNING.</i></h2>
+        <p class="desktop-only" data-i18n="contact.p">Tell us about your fleet, machinery, tanks, pipelines or field operation. We respond with a clear technical proposal, defined scope and real timelines. Direct attention to companies and industrial operations.</p>
+        <p class="mobile-only contact-intro" data-i18n="m.contact.intro">Base: Campo Boscán, Km 45 vía Perijá — La Cañada, Zulia. Fleets, welding, civil works & pipelines.</p>
+        <div class="desktop-only contacto-actions">
+          <a href="mailto:Info@inmerca.net" class="btn-primary" style="padding:16px 28px"><span data-i18n="contact.btnMail">Info@inmerca.net — QUOTE</span> <span>→</span></a>
+          <a href="tel:+17866568804" class="btn-ghost" style="border-color:var(--accent);color:var(--accent)"><span data-i18n="contact.btnPhone">+1 (786) 656-8804 — CALL</span></a>
+          <a href="https://instagram.com/inmerca.k45" target="_blank" class="btn-ghost" data-i18n="contact.btnIg">@inmerca.k45 — Instagram</a>
+        </div>
+        <div class="mobile-only">
+          <a href="mailto:Info@inmerca.net?subject=Quote%20INMERCA" class="big-cta"><span data-i18n="contact.infoMail">Info@inmerca.net</span> <span>→</span></a>
+          <a href="tel:+17866568804" style="margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:1px solid var(--accent);background:rgba(255,59,20,0.08);padding:12px;font-family:var(--font-label);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent)">+1 (786) 656-8804 — CALL / WHATSAPP</a>
+          <a href="tel:+584146320009" style="margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:1px solid var(--line);padding:10px;font-family:var(--font-label);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)">0414 6320009 — VE</a>
+          <a href="https://instagram.com/inmerca.k45" target="_blank" style="margin-top:10px;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:1px solid var(--line);padding:12px;font-family:var(--font-label);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)" data-i18n="contact.btnIg">@inmerca.k45 — 1430 followers</a>
+        </div>
+        <div class="contacto-info">
+          <div class="ci ci-location">
+            <label data-i18n="contact.infoLocLabel">Location — Operations Workshop</label>
+            <p class="desktop-only" data-i18n-html="contact.infoLoc">Sector Campo Boscán, Km 45<br>Carretera vía Perijá, Municipio La Cañada<br>Estado Zulia, Venezuela</p>
+            <p class="mobile-only">Campo Boscán<br>Km 45 vía Perijá</p>
+          </div>
+          <div class="desktop-only ci">
+            <label data-i18n="contact.infoCoverageLabel">Coverage</label>
+            <p data-i18n-html="contact.infoCoverage">Vehicles & machinery + petroleum tanks,<br>pipelines, welding & infrastructure</p>
+          </div>
+          <div class="ci">
+            <label data-i18n="contact.infoMailLabel">Official email</label>
+            <p><a href="mailto:Info@inmerca.net" data-i18n="contact.infoMail">Info@inmerca.net</a></p>
+          </div>
+          <div class="ci ci-phone">
+            <label data-i18n="contact.infoPhoneLabel">Phone / WhatsApp</label>
+            <p><a href="tel:+17866568804" data-i18n="contact.infoPhone">+1 (786) 656-8804</a><br><a href="tel:+584146320009" class="phone-ve">0414 6320009 — VE</a></p>
+          </div>
+          <div class="ci ci-rif">
+            <div>
+              <label data-i18n="contact.infoRifLabel">RIF • Experience</label>
+              <p data-i18n-html="contact.infoRif">J-309999435<br>20+ years supporting operations</p>
+            </div>
+            <div class="desktop-only" style="text-align:right;opacity:0.6;font-family:var(--font-label);font-size:10px;align-self:center">INMERCA<br>Solutions Industriales</div>
+          </div>
+        </div>
+        <div class="desktop-only" style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;font-family:var(--font-label);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)">
+          <span style="padding:6px 10px;background:var(--bg);border:1px solid var(--line)" data-i18n="contact.formTag1">No commitment — Initial assessment</span>
+          <span style="padding:6px 10px;background:var(--accent);color:#fff" data-i18n="contact.formTag2">Response within 24h</span>
+        </div>
+      </div>
+
+      <div class="desktop-only contacto-form reveal reveal-d1" id="form">
+        <h3 data-i18n="contact.formTitle">Request a quote</h3>
+        <p data-i18n="contact.formP">Fill in the details and we'll get back with a tailored technical proposal.</p>
+        <form id="quoteForm" action="https://formsubmit.co/Info@inmerca.net" method="POST">
+          <input type="hidden" name="_subject" value="Nueva cotización — INMERCA Web">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none">
+          <input type="hidden" name="_autoresponse" value="Gracias por contactar a INMERCA. Hemos recibido tu solicitud y te responderemos en menos de 24h. / Thank you for contacting INMERCA. We received your request and will reply within 24h.">
+          <div class="form-grid">
+            <div class="fg">
+              <label for="quote-name" data-i18n="contact.formName">Full name</label>
+              <input type="text" id="quote-name" name="name" data-i18n-placeholder="contact.formPhName" placeholder="E.g. Carlos Andrade" required>
+            </div>
+            <div class="fg">
+              <label for="quote-company" data-i18n="contact.formCompany">Company / Operation</label>
+              <input type="text" id="quote-company" name="company" data-i18n-placeholder="contact.formPhCompany" placeholder="E.g. Chevron — Field XYZ" required>
+            </div>
+            <div class="fg">
+              <label for="quote-email" data-i18n="contact.formEmail">Email</label>
+              <input type="email" id="quote-email" name="email" placeholder="name@company.com" required>
+            </div>
+            <div class="fg">
+              <label for="quote-phone" data-i18n="contact.formPhone">Phone</label>
+              <input type="tel" id="quote-phone" name="phone" placeholder="+58 414 6320009">
+            </div>
+            <div class="fg">
+              <label for="svcSelect" data-i18n="contact.formService">Service of interest</label>
+              <select id="svcSelect" data-i18n-options="contact.formOptions" name="service">
+                <option>Fleet maintenance</option>
+                <option>Civil construction</option>
+                <option>Industrial welding</option>
+                <option>Heavy fleet mobilization</option>
+                <option>Earthmoving & remediation</option>
+                <option>Oilfield supply</option>
+                <option>Qualified personnel</option>
+                <option>Field relocation</option>
+                <option>Pipelines & stations</option>
+                <option>Storage & decarbonization</option>
+                <option>Investment alliances</option>
+                <option>Other / Integrated</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="unitsSelect" data-i18n="contact.formUnits">Number of units</label>
+              <select id="unitsSelect" data-i18n-options="contact.formUnitsOptions" name="units">
+                <option>1 — 10</option>
+                <option>11 — 30</option>
+                <option>31 — 80</option>
+                <option>80+</option>
+              </select>
+            </div>
+            <div class="fg full">
+              <label for="quote-message" data-i18n="contact.formMsg">Describe your need</label>
+              <textarea id="quote-message" name="message" data-i18n-placeholder="contact.formPhMsg" placeholder="Type of fleet, machinery, tanks, pipelines, location, frequency and scope required..."></textarea>
+            </div>
+          </div>
+          <div class="form-foot">
+            <p data-i18n="contact.formPrivacy">By sending you agree to be contacted by INMERCA. Data treated with operational confidentiality.</p>
+            <button type="submit" class="btn-submit">
+              <span data-i18n="contact.formSubmit">SEND REQUEST →</span>
+              <span data-i18n="contact.sending">Sending…</span>
+            </button>
+          </div>
+          <p class="quote-error" role="alert" data-i18n="contact.error" hidden>We couldn't confirm delivery. Send your request by email or try again.</p>
+        </form>
+        <div class="quote-success" role="status" tabindex="-1" hidden>
+          <strong data-i18n="contact.sentTitle">REQUEST SENT ✓</strong>
+          <p data-i18n="contact.sentP">Thanks for contacting INMERCA. We'll reply in under 24 hours.</p>
+          <small data-i18n="contact.sentNote">Sent to Info@inmerca.net • Phone: 0414 6320009</small>
+        </div>
+        <div class="hair" style="margin-top:20px"></div>
+        <div style="margin-top:14px;display:flex;justify-content:space-between;gap:12px;font-family:var(--font-label);font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted2)">
+          <span>INMERCA — Documentation & traceability in every service</span>
+          <span>SSL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-only m-contact-note"><span>Sector La Cañada — Edo. Zulia</span><span>RIF J-309999435</span></div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-identity">
+          <a href="#inicio"><img src="images/logo-inmerca-naranja.png" alt="INMERCA Soluciones Industriales" class="logo-img logo-img--footer" width="170" height="28"></a>
+          <span class="mobile-only">RIF J-309999435</span>
+        </div>
+        <p data-i18n-html="footer.about"><strong>Industria Mecánica Rubio C.A.</strong> — Soluciones Industriales<br>Petroleum services, maintenance, logistics and operations for fleets, machinery, tanks, pipelines and oilfield infrastructure.</p>
+        <div class="desktop-only tag"><span style="width:6px;height:6px;background:var(--accent);display:block"></span> RIF J-309999435 • +20 years • Campo Boscán Km 45</div>
+        <div class="footer-contacts">
+          <a href="mailto:Info@inmerca.net" style="color:var(--accent);border:1px solid var(--accent);padding:6px 10px">Info@inmerca.net</a>
+          <a href="tel:+17866568804" style="color:#fff;border:1px solid rgba(255,255,255,0.2);padding:6px 10px"><span class="desktop-only">+1 (786) 656-8804</span><span class="mobile-only">+1 786 656-8804</span></a>
+          <a href="tel:+584146320009" style="color:var(--muted);border:1px solid var(--line);padding:6px 10px">0414 6320009 — VE</a>
+          <a class="desktop-only" href="https://instagram.com/inmerca.k45" target="_blank" style="color:var(--muted);border:1px solid var(--line);padding:6px 10px">@inmerca.k45 • 1430 followers</a>
+        </div>
+      </div>
+      <div class="footer-nav footer-col">
+        <h4 class="desktop-only" data-i18n="footer.navTitle">Navigation</h4>
+        <ul>
+          <li><a href="#inicio" data-i18n="nav.home">Home</a></li>
+          <li class="desktop-only"><a href="#nosotros" data-i18n="nav.about">About</a></li>
+          <li><a href="#servicios" data-i18n="nav.services">Services</a></li>
+          <li class="desktop-only"><a href="#flota" data-i18n="nav.fleet">Fleet & Equipment</a></li>
+          <li><a href="#operaciones" data-i18n="nav.operations">Operations</a></li>
+          <li><a href="#contacto" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="desktop-only footer-col">
+        <h4 data-i18n="footer.capTitle">Capabilities</h4>
+        <ul>
+          <li><a href="#servicios" data-i18n="footer.cap1">Preventive maintenance</a></li>
+          <li><a href="#servicios" data-i18n="footer.cap2">Corrective maintenance</a></li>
+          <li><a href="#servicios" data-i18n="footer.cap3">Fleet management</a></li>
+          <li><a href="#servicios" data-i18n="footer.cap6">Tank & Pipeline • Welding • Infrastructure</a></li>
+          <li><a href="#operaciones" data-i18n="footer.cap5">Chevron — Oilfield</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.bottomLeft">© 2026 INMERCA. All rights reserved. Industrial & energy operations.</span>
+      <span class="desktop-only" data-i18n="footer.bottomRight">Built for operations that cannot stop.</span>
+      <span class="mobile-only">La Cañada, Zulia</span>
+    </div>
+    <div class="footer-big">INMERCA</div>
+    <div class="desktop-only" style="margin-top:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--font-label);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted2);border-top:1px solid var(--line);padding-top:14px">
+      <span>Premium editorial design — Cinematic industrial</span>
+      <span>100% real INMERCA photography — 126 documentary images</span>
+    </div>
+  </div>
+</footer>
+
+  <script src="js/translations.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/quote.js" defer></script>
+  <script src="js/motion.js" defer></script>
+</body>
+</html>

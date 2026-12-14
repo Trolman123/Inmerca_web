@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/mobile", "destination": "/", "permanent": true },
+    { "source": "/mobile.html", "destination": "/", "permanent": true }
+  ]
+}
